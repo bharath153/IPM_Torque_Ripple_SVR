@@ -18,7 +18,7 @@ It does **not** currently contain the complete training source tree described by
 
 ## Experiment Summary
 
-The experiment evaluates Support Vector Regression with an RBF kernel as a surrogate for IPM torque-ripple prediction.
+The experiment evaluates Support Vector Regression with an RBF kernel as a surrogate for IPM torque-ripple prediction. Selected designs still require high-fidelity verification.
 
 Saved metrics are available in:
 
@@ -50,3 +50,5 @@ use:
 ## Why this repository remains public
 
 It preserves a small, independently addressable experiment/result record while the main repository provides the complete engineering narrative.
+
+The saved metrics are a historical result snapshot. The training data and evaluation code are not included here.
